@@ -23,6 +23,7 @@ import android.content.SharedPreferences;
 import android.preference.PreferenceManager;
 
 import com.android.deskclock.controller.Controller;
+import com.android.deskclock.cosmic.ClockLook;
 import com.android.deskclock.data.DataModel;
 import com.android.deskclock.events.LogEventTracker;
 import com.android.deskclock.uidata.UiDataModel;
@@ -42,6 +43,7 @@ public class DeskClockApplication extends Application {
         Controller.getController().setContext(applicationContext);
         Controller.getController().addEventTracker(new LogEventTracker(applicationContext));
         DynamicColors.applyToActivitiesIfAvailable(this);
+        ClockLook.install(this);
     }
 
     /**

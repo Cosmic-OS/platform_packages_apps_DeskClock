@@ -6,7 +6,7 @@ package {
 android_app {
     name: "DeskClock",
     resource_dirs: ["res"],
-    sdk_version: "current",
+    sdk_version: "system_current",
     overrides: ["AlarmClock"],
     optimize: {
         optimize: true,
@@ -26,6 +26,7 @@ android_app {
         "androidx.arch.core_core-common",
         "androidx.lifecycle_lifecycle-common",
         "com.google.android.material_material",
+        "cosmicpageslib",
         "androidx.lifecycle_lifecycle-runtime",
         "androidx.transition_transition",
         "androidx.core_core",
