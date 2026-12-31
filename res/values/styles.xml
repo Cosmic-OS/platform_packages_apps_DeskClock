@@ -114,7 +114,9 @@
     </style>
 
     <style name="AlertDialogTheme" parent="@style/ThemeOverlay.AppCompat.Dialog.Alert">
-        <item name="android:background">@drawable/popup_background</item>
+        <item name="android:windowBackground">@*android:drawable/dialog_background_glass</item>
+        <item name="android:colorBackground">?attr/colorSurfaceVariant</item>
+        <item name="android:dialogCornerRadius">28dp</item>
         <item name="dialogCornerRadius">28dp</item>
     </style>
 

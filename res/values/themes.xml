@@ -34,6 +34,7 @@
         <item name="colorPrimaryDark">?android:attr/colorBackground</item>
 
         <item name="alertDialogTheme">@style/AlertDialogTheme</item>
+        <item name="android:alertDialogTheme">@style/AlertDialogTheme</item>
         <item name="snackbarStyle">@style/SnackBarStyle</item>
         <item name="snackbarButtonStyle">@style/SnackBarButtonStyle</item>
         <item name="snackbarTextViewStyle">@style/SnackBarTextStyle</item>
