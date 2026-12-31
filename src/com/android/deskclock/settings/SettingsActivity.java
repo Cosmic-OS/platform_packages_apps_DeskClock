@@ -107,6 +107,8 @@ public final class SettingsActivity extends ToolbarBaseActivity {
         @Override
         public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
             super.onViewCreated(view, savedInstanceState);
+            // The cards have lines of their own.
+            setDivider(null);
             int paddingLeftRight = Math.round(
                     getResources().getDimension(R.dimen.settings_padding) *
                     getResources().getDisplayMetrics().densityDpi / 160f);
