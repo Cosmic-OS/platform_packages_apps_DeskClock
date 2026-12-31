@@ -87,8 +87,14 @@ public final class ClockLook implements PageBook {
             onSky(activity.findViewById(R.id.hint), dresser);
             return true;
         }
-        dresser.head(view);
-        part(view, dresser);
+        // The bar of some pages is beside their content, not in it.
+        dresser.head(activity.getWindow().getDecorView());
+        final View cities = view.findViewById(R.id.cities_list);
+        if (cities != null) {
+            AppLook.sheet(dresser, cities);
+        } else {
+            part(view, dresser);
+        }
         return true;
     }
 
